@@ -2,7 +2,6 @@ import { Button } from "./ui/button";
 import { Menu, X } from "lucide-react";
 import { useState } from "react";
 import Logo from "../assets/logo original.png"
-import About from "../pages/About.tsx"
 
 export default function HeaderPages() {
 
@@ -16,7 +15,7 @@ export default function HeaderPages() {
                 </div>
 
                 <nav className="hidden md:flex items-center gap-8">
-                    <a href="/public"><button
+                    <a href="/"><button
                         className="text-gray-700 hover:text-[rgb(1,71,97)] transition-colors font-medium"
                     >
                         Home
@@ -60,7 +59,7 @@ export default function HeaderPages() {
             {mobileMenuOpen && (
                 <div className="md:hidden border-t border-gray-200 bg-white animate-slide-in-down">
                     <nav className="container py-4 flex flex-col gap-4">
-                        <a href="/public" ><button
+                        <a href="/" ><button
                             className="text-left text-gray-700 hover:text-[rgb(1,71,97)] transition-colors font-medium py-2"
                         >
                             Home
